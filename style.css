@@ -1,0 +1,292 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0a1420;
+    color: #e2e8f0;
+    padding-top: 70px;
+}
+
+.barra-fixa {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    background-color: #0b1a2b;
+    border-bottom: 2px solid #49125c;
+    z-index: 100;
+}
+
+.container-pagina {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 25px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 25px;
+    background-color: #0f172a;
+    border: 1px solid #49125c;
+    border-radius: 14px;
+    margin-bottom: 25px;
+}
+
+.menu-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn-nav {
+    display: inline-block;
+    background-color: #bf1fd1;
+    color: #ffffff;
+    padding: 13px 24px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 20px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.btn-nav:hover {
+    background-color: #d94be8;
+    transform: translateY(-2px);
+}
+
+.btn-nav.ativo {
+    background-color: #870f94;
+}
+
+/* Navegação interna dos tópicos */
+.nav-topicos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.link-topico {
+    background-color: #132034;
+    color: #e2e8f0;
+    border: 1px solid #49125c;
+    padding: 10px 18px;
+    border-radius: 18px;
+    font-size: 13px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.link-topico:hover {
+    background-color: #bf1fd1;
+    color: #ffffff;
+}
+
+/* Área principal */
+.hero {
+    text-align: center;
+    padding: 45px 25px;
+    background: linear-gradient(135deg, #1b0f2b, #0f172a);
+    border: 1px solid #49125c;
+    border-radius: 16px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    color: #d94be8;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    color: #cbd5e1;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.conteudo {
+    background-color: #0f172a;
+    border: 1px solid #49125c;
+    border-radius: 16px;
+    padding: 30px;
+}
+
+.conteudo h1 {
+    color: #d94be8;
+    margin-bottom: 20px;
+}
+
+.conteudo h2 {
+    color: #e879f9;
+    margin: 25px 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #49125c;
+}
+
+.conteudo p {
+    color: #cbd5e1;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+/* Cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.card {
+    background-color: #132034;
+    border: 1px solid #49125c;
+    border-radius: 14px;
+    padding: 20px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: #bf1fd1;
+}
+
+.card h3 {
+    color: #e879f9;
+    margin-bottom: 10px;
+}
+
+.card p {
+    margin-bottom: 0;
+}
+
+/* Lista de habilidades */
+.lista-habilidades {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.tag {
+    background-color: #1b0f2b;
+    border: 1px solid #bf1fd1;
+    color: #e879f9;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Deixa espaço para a barra fixa ao clicar nos tópicos */
+section[id] {
+    scroll-margin-top: 95px;
+}
+
+/* Rodapé */
+.rodape {
+    text-align: center;
+    margin-top: 25px;
+    padding: 20px;
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+a {
+    color: #bf1fd1;
+}
+
+.eu {
+    max-width: 40%;
+    height: auto;
+    display: block;
+    margin-left: 260px;
+}
+
+/* Bicileta */
+@keyframes trilha-tela-inteira {
+    0%   { transform: translate(-200px, 12vh) scaleX(1) rotate(10deg); }
+    15%  { transform: translate(30vw, 34vh) scaleX(1) rotate(-14deg); }
+    30%  { transform: translate(70vw, 18vh) scaleX(1) rotate(12deg); }
+    45%  { transform: translate(110vw, 45vh) scaleX(1) rotate(8deg); }
+    49%  { transform: translate(110vw, 72vh) scaleX(1) rotate(8deg); }
+    50%  { transform: translate(110vw, 72vh) scaleX(-1) rotate(10deg); }
+    65%  { transform: translate(70vw, 82vh) scaleX(-1) rotate(-16deg); }
+    80%  { transform: translate(30vw, 55vh) scaleX(-1) rotate(10deg); }
+    95%  { transform: translate(-200px, 75vh) scaleX(-1) rotate(6deg); }
+    99%  { transform: translate(-200px, 12vh) scaleX(-1) rotate(10deg); }
+    100% { transform: translate(-200px, 12vh) scaleX(1) rotate(10deg); }
+}
+
+@keyframes balanco-trilha {
+    0%, 100% { transform: translateY(0px); }
+    50%      { transform: translateY(-6px); }
+}
+
+@keyframes girar-roda {
+    0%   { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.bike-icone {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    pointer-events: none;
+    animation: trilha-tela-inteira 14s linear infinite;
+}
+
+.bike-svg {
+    display: block;
+    animation: balanco-trilha 0.8s ease-in-out infinite;
+}
+
+.roda-girando {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: girar-roda 0.6s linear infinite;
+}
+
+/* Curriculo */
+.barra-fixa {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.btn-curriculo {
+    background-color: #b013b6;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.btn-curriculo:hover {
+    background-color: #d946ef;
+    transform: scale(1.05);
+}
